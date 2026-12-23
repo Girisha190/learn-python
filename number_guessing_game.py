@@ -1,4 +1,5 @@
-hide=17
+import random
+hide=random.randint(1,20)
 attempt=0
 while True:
     num=input("Guess the secreat number between 1 and 20 : ")
